@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Café Sistema</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="src/styles/main.css">
+</head>
+
+<body>
+
+<header>
+  <h1>☕ Café Sistema</h1>
+  <span>v1.0.0 — Sprint 1</span>
+</header>
+
+<div class="layout">
+  <aside class="sidebar">
+    <div class="sidebar-title">Menú</div>
+    <button class="nav-btn active">🗺️ Mesas</button>
+    <button class="nav-btn">🧾 Pedidos</button>
+    <button class="nav-btn">⏳ Turnos</button>
+    <button class="nav-btn">👥 Empleados</button>
+
+    <div class="legend">
+      <div class="sidebar-title">Estados</div>
+      <div class="legend-item"><div class="dot" style="background:#4caf50"></div> Libre</div>
+      <div class="legend-item"><div class="dot" style="background:#e64a19"></div> Ocupada</div>
+      <div class="legend-item"><div class="dot" style="background:#f9a825"></div> Reservada</div>
+    </div>
+  </aside>
+
+  <main class="main">
+    <div class="main-header">
+      <h2>Mapa de mesas</h2>
+      <button class="btn-primary" id="btn-nueva">+ Nueva mesa</button>
+    </div>
+
+    <div class="stats">
+      <div class="stat">
+        <div class="stat-num" id="cnt-libre">0</div>
+        <div class="stat-label">Libres</div>
+      </div>
+      <div class="stat">
+        <div class="stat-num" id="cnt-ocupada">0</div>
+        <div class="stat-label">Ocupadas</div>
+      </div>
+      <div class="stat">
+        <div class="stat-num" id="cnt-reservada">0</div>
+        <div class="stat-label">Reservadas</div>
+      </div>
+    </div>
+
+    <div class="mesas-grid" id="mesas-grid"></div>
+  </main>
+</div>
+
+<div class="overlay" id="overlay">
+  <div class="modal">
+    <h3 id="modal-titulo"></h3>
+    <div class="modal-btns" id="modal-btns"></div>
+    <button class="modal-cancel" id="modal-cancel">Cancelar</button>
+  </div>
+</div>
+
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
